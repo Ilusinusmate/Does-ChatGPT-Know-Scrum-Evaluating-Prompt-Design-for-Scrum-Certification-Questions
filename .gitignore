@@ -1,0 +1,81 @@
+# Research Repository .gitignore
+
+# Environment variables and API keys
+.env
+.env.local
+.env.*.local
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Data files (uncomment if you want to exclude large data files)
+# data/raw/*.xlsx
+# data/processed/*.xlsx
+# data/results/*.xlsx
+# plots/*.png
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Backup files
+*.bak
+*.backup
+
+# Large data files (optional - uncomment if needed)
+# *.xlsx
+# *.csv
+# plots/*.png
+
+# API response caches (if any)
+cache/
+*.pkl
+*.pickle
+
+*CITATION.cff
+
+venv
